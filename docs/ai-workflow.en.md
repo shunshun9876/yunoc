@@ -28,22 +28,22 @@ Here is a practical Yunoc setup designed for stable, predictable AI workflows.
 ## Why This Setup Fits AI & Developer Workflows
 
 - **Fewer region-mismatch interruptions**: Keeping outbound traffic unified and blocking local-IP fallback on drops reduces unexpected session resets, repeated verification prompts, and region warnings (note: always follow each AI provider's own terms of service and account policies).
-- **No simultaneous device limit on paid plans**: All paid Yunoc plans (both monthly plans and 365-day data packs) place no limit on simultaneous online devices, letting your desktop, laptop, phone, and tablet stay connected together ([Simultaneous Device Rules](https://www.yunoc.com/plans/devices?lang=en)).
-- **Test before buying**: Every new account includes automatic free trial time with no payment required so you can verify your own devices and workflows first ([Start Free Trial](https://www.yunoc.com/?lang=en#trial)).
+- **No simultaneous device limit on paid plans**: All paid Yunoc plans (both monthly plans and 365-day data packs) place no limit on simultaneous online devices, letting your desktop, laptop, phone, and tablet stay connected together ([Simultaneous Device Rules](https://www.yunoc.com/en/plans/devices)).
+- **Test before buying**: Every new account includes automatic free trial time with no payment required so you can verify your own devices and workflows first ([Start Free Trial](https://www.yunoc.com/en#trial)).
 
 ---
 
 ## Quick Plan Selection
 
-- **Daily remote work & heavy AI / dev usage**: Monthly plans with recurring data allowance resets ([Compare Plans](https://www.yunoc.com/plans?lang=en)).
-- **Lighter, travel, or backup usage**: **365-day data packs** with a single annual allowance that does not reset monthly ([Data Allowance Rules](https://www.yunoc.com/plans/data?lang=en)).
+- **Daily remote work & heavy AI / dev usage**: Monthly plans with recurring data allowance resets ([Compare Plans](https://www.yunoc.com/en/plans)).
+- **Lighter, travel, or backup usage**: **365-day data packs** with a single annual allowance that does not reset monthly ([Data Allowance Rules](https://www.yunoc.com/en/plans/data)).
 
 ---
 
 ## Related Official Links
 
-- [Can I use it with ChatGPT and other overseas AI tools? (FAQ)](https://www.yunoc.com/faq?lang=en#faq-ai)
-- [Cross-Border Remote Work & Dev Guide](https://www.yunoc.com/guide/cross-border-remote?lang=en)
-- [Return-to-China Routing Guide](https://www.yunoc.com/guide/return-china?lang=en)
-- [Local Routing, Access & Speed Troubleshooting](https://www.yunoc.com/help/routing?lang=en)
-- [Sign-In, Line Sync & Connection Troubleshooting](https://www.yunoc.com/help/connect?lang=en)
+- [Can I use it with ChatGPT and other overseas AI tools? (FAQ)](https://www.yunoc.com/en/faq#faq-ai)
+- [Cross-Border Remote Work & Dev Guide](https://www.yunoc.com/en/guide/cross-border-remote)
+- [Return-to-China Routing Guide](https://www.yunoc.com/en/guide/return-china)
+- [Local Routing, Access & Speed Troubleshooting](https://www.yunoc.com/en/help/routing)
+- [Sign-In, Line Sync & Connection Troubleshooting](https://www.yunoc.com/en/help/connect)
