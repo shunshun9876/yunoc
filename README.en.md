@@ -4,13 +4,13 @@
 
 # Yunoc — Enterprise-Grade Cross-Border Secure Connection
 
-[![Official Website](https://img.shields.io/badge/Website-www.yunoc.com-2B53C4)](https://www.yunoc.com/?lang=en)
-[![Free Trial](https://img.shields.io/badge/Free%20Trial-Included%20on%20Signup-2E7D32)](https://www.yunoc.com/?lang=en#trial)
+[![Official Website](https://img.shields.io/badge/Website-www.yunoc.com-2B53C4)](https://www.yunoc.com/en)
+[![Free Trial](https://img.shields.io/badge/Free%20Trial-Included%20on%20Signup-2E7D32)](https://www.yunoc.com/en#trial)
 [![Kill Switch](https://img.shields.io/badge/Kill%20Switch-System--Level%20IP%20Protection-0F766E)](docs/kill-switch.en.md)
 [![MCP Server](https://img.shields.io/badge/MCP%20Server-com.yunoc%2Fsite-1F7A8C)](https://github.com/shunshun9876/yunoc-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-[Yunoc](https://www.yunoc.com/?lang=en) is an **enterprise-grade cross-border secure connection service** built for remote work, overseas development, and everyday AI tool workflows. It uses mature industry encryption standards with official **Windows, macOS, and Android apps** plus setup guides for every major platform.
+[Yunoc](https://www.yunoc.com/en) is an **enterprise-grade cross-border secure connection service** built for remote work, overseas development, and everyday AI tool workflows. It uses mature industry encryption standards with official **Windows, macOS, and Android apps** plus setup guides for every major platform.
 
 This repository hosts Yunoc's public product guide and security feature documentation, highlighting **system-level Kill Switch protection**, **preventing accidental local IP fallback**, and **reliable access to overseas AI services**.
 
@@ -35,11 +35,11 @@ For overseas AI platforms and developer tools sensitive to region consistency �
 ### 3. Clear Privacy Boundaries & Credential Isolation
 - **No data selling, no cross-app ad tracking**: Client data is processed strictly to provide and maintain the connection service you select. Protection toggles, App Lock settings, and local preferences stay on your device.
 - **Separated credentials**: Website sign-in passwords and connection credentials for other clients are kept separate. Official Yunoc apps sign in directly with your website account and sync routes automatically.
-- Full details and user rights: [Privacy Policy](https://www.yunoc.com/privacy?lang=en) · [Terms of Service](https://www.yunoc.com/terms?lang=en).
+- Full details and user rights: [Privacy Policy](https://www.yunoc.com/en/privacy) · [Terms of Service](https://www.yunoc.com/en/terms).
 
 ### 4. Flexible Multi-Device Plans & Free Trial
-- **Free trial on signup**: Every new account automatically receives free trial time with no payment card required — test on your own devices before buying ([Start Free Trial](https://www.yunoc.com/?lang=en#trial)).
-- **No simultaneous device limit on paid plans**: Choose between monthly plans and 365-day data packs to cover phones, laptops, and workstations together ([View Plans & Pricing](https://www.yunoc.com/plans?lang=en)).
+- **Free trial on signup**: Every new account automatically receives free trial time with no payment card required — test on your own devices before buying ([Start Free Trial](https://www.yunoc.com/en#trial)).
+- **No simultaneous device limit on paid plans**: Choose between monthly plans and 365-day data packs to cover phones, laptops, and workstations together ([View Plans & Pricing](https://www.yunoc.com/en/plans)).
 
 ---
 
@@ -47,13 +47,13 @@ For overseas AI platforms and developer tools sensitive to region consistency �
 
 | Platform | Setup Method | Kill Switch / Protection | Official Guide |
 | --- | --- | --- | --- |
-| **Windows** | Official Yunoc Desktop App (account sign-in & line sync) | Built-in OS firewall Kill Switch (standard & strict mode, LAN allow), App Lock | [Windows Guide](https://www.yunoc.com/guide/windows?lang=en) |
-| **macOS** | Official Yunoc Desktop App (Apple Silicon, account sign-in & line sync) | Built-in OS firewall Kill Switch (standard & strict mode, LAN allow), App Lock | [macOS Guide](https://www.yunoc.com/guide/macos?lang=en) |
-| **Android** | Official Yunoc Android App (account sign-in & line sync) | Native Android always-on & block-unencrypted-connections integration | [Android Guide](https://www.yunoc.com/guide/android?lang=en) |
-| **iPhone / iPad** | Supported secure connection client (subscription import / password setup) | Follow official setup guide | [iOS Guide](https://www.yunoc.com/guide/ios?lang=en) |
-| **Linux / OpenWrt** | CLI client / router LuCI setup | Ideal for dev boxes, servers, and shared LAN access | [Linux Guide](https://www.yunoc.com/guide/linux?lang=en) · [OpenWrt Guide](https://www.yunoc.com/guide/openwrt?lang=en) |
+| **Windows** | Official Yunoc Desktop App (account sign-in & line sync) | Built-in OS firewall Kill Switch (standard & strict mode, LAN allow), App Lock | [Windows Guide](https://www.yunoc.com/en/guide/windows) |
+| **macOS** | Official Yunoc Desktop App (Apple Silicon, account sign-in & line sync) | Built-in OS firewall Kill Switch (standard & strict mode, LAN allow), App Lock | [macOS Guide](https://www.yunoc.com/en/guide/macos) |
+| **Android** | Official Yunoc Android App (account sign-in & line sync) | Native Android always-on & block-unencrypted-connections integration | [Android Guide](https://www.yunoc.com/en/guide/android) |
+| **iPhone / iPad** | Supported secure connection client (subscription import / password setup) | Follow official setup guide | [iOS Guide](https://www.yunoc.com/en/guide/ios) |
+| **Linux / OpenWrt** | CLI client / router LuCI setup | Ideal for dev boxes, servers, and shared LAN access | [Linux Guide](https://www.yunoc.com/en/guide/linux) · [OpenWrt Guide](https://www.yunoc.com/en/guide/openwrt) |
 
-> Full OS requirements & download compatibility table: [Download & Compatibility](https://www.yunoc.com/download?lang=en#compatibility)
+> Full OS requirements & download compatibility table: [Download & Compatibility](https://www.yunoc.com/en/download#compatibility)
 
 ---
 
@@ -62,9 +62,9 @@ For overseas AI platforms and developer tools sensitive to region consistency �
 - **[System-Level Kill Switch Guide](docs/kill-switch.en.md)** ([简体中文](docs/kill-switch.md))
 - **[AI Services & Cross-Border Workflow Guide](docs/ai-workflow.en.md)** ([简体中文](docs/ai-workflow.md))
 - **Official Website Resources**:
-  - [Plans & Pricing](https://www.yunoc.com/plans?lang=en) · [Data Allowance Rules](https://www.yunoc.com/plans/data?lang=en) · [Simultaneous Devices](https://www.yunoc.com/plans/devices?lang=en)
-  - [Routing Modes Compared](https://www.yunoc.com/guide/modes?lang=en) · [Return-to-China Routing](https://www.yunoc.com/guide/return-china?lang=en) · [Cross-Border Remote Work](https://www.yunoc.com/guide/cross-border-remote?lang=en)
-  - [Help Center](https://www.yunoc.com/help?lang=en) · [Windows Virtual Adapter Troubleshooting](https://www.yunoc.com/help/windows-virtual-adapter?lang=en) · [FAQ](https://www.yunoc.com/faq?lang=en)
+  - [Plans & Pricing](https://www.yunoc.com/en/plans) · [Data Allowance Rules](https://www.yunoc.com/en/plans/data) · [Simultaneous Devices](https://www.yunoc.com/en/plans/devices)
+  - [Routing Modes Compared](https://www.yunoc.com/en/guide/modes) · [Return-to-China Routing](https://www.yunoc.com/en/guide/return-china) · [Cross-Border Remote Work](https://www.yunoc.com/en/guide/cross-border-remote)
+  - [Help Center](https://www.yunoc.com/en/help) · [Windows Virtual Adapter Troubleshooting](https://www.yunoc.com/en/help/windows-virtual-adapter) · [FAQ](https://www.yunoc.com/en/faq)
 
 ---
 
