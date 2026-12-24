@@ -52,8 +52,8 @@ Yunoc enforces disconnect protection at the **operating-system network protectio
 
 ## Related Official Pages
 
-- [Download Yunoc Clients & Compatibility](https://www.yunoc.com/download?lang=en#compatibility)
-- [Routing Modes Compared](https://www.yunoc.com/guide/modes?lang=en)
-- [Drops, Sleep & Reconnecting Help](https://www.yunoc.com/help/drops?lang=en)
-- [Windows Virtual Adapter Troubleshooting](https://www.yunoc.com/help/windows-virtual-adapter?lang=en)
-- [Privacy Policy](https://www.yunoc.com/privacy?lang=en)
+- [Download Yunoc Clients & Compatibility](https://www.yunoc.com/en/download#compatibility)
+- [Routing Modes Compared](https://www.yunoc.com/en/guide/modes)
+- [Drops, Sleep & Reconnecting Help](https://www.yunoc.com/en/help/drops)
+- [Windows Virtual Adapter Troubleshooting](https://www.yunoc.com/en/help/windows-virtual-adapter)
+- [Privacy Policy](https://www.yunoc.com/en/privacy)
